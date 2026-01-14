@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+
+# Vector DB
+chroma_db/
+
+# Uploaded files
+data/
+
+# Logs
+*.log
